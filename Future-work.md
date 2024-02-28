@@ -1,0 +1,2 @@
+- Add items from the indices in the letters.
+- Add information to each Sotheby's lot with the number of items in the lot. We don't always have bibliographic information for all the items, so there are many "unknown" items, and we should quantify the knowns vs. unknowns.
